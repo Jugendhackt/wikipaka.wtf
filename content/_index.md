@@ -3,7 +3,7 @@ title = "Wikipaka"
 date = "2026-12-25"
 +++
 
-![Wikipaka TF ident](/img/wikipaka-logo-safezone-white.png)
+![Wikipaka TF ident](/img/wikipaka-logo-safezone-green.png)
 
 # Die Wikipaka-WG auf dem 40C3
 
